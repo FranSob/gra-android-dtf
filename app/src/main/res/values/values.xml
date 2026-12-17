@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Osada DTF</string>
+    <color name="canvas">#11141F</color>
+    <color name="ic_bg">#5BA84A</color>
+    <style name="Theme.Osada" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/canvas</item>
+    </style>
+</resources>
